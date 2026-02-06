@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+</head>
+<body>
+<h1>Course Reg.form</h1>
+<h2>personal details</h2>
+<lengend></lengend>
+<form action="">
+    <table>
+        <tr> 
+            <td><label for="fname">first Name</label></td>
+        <td><input type="text" placeholder="Ex: swapna" required /></td>
+    </tr>
+        <tr>
+            <td> <label for ="sname">surname</label></td>
+        <td> <input type="text"  > </td>
+    </tr>
+        <tr>
+            <td> <laabel for ="mobnum">Mobile Number</laabel></td>
+        <td> <input type="tel" /> </td>
+    </tr>
+        <tr>
+            <td><label for="email">Email ID</label></td>
+        <td><input type="email"/> </td>
+    </tr>
+        <tr>
+            <td><label for="password">password</label></td>
+        <td> <input for="password"><br></td>
+    </tr>
+        <tr>
+            <td> <label for="cpassword">Confirm password</label></td>
+        <td><input type="password"/><br></td>
+    </tr>
+        <tr>
+            <td>   <label for="dob">DOB</label></td>
+        <td><input for="date"></br></td>
+    </tr>
+        <tr>
+            <td><label for="age">AGE</label></td>
+        <td><input type="number" min="18"></td>
+    </tr>
+        <tr>
+        <td> <label for="gender">Gender</label></td>
+        <td> <input type="radio"/><lable>MALE</lable></td>
+        <td> <input type="radio"/><label>FEMALE</label></td>
+        <td> <input type="radio"/><label>OTHER</label></td>
+        <form action="">
+            <fieldset style="width: 0px">
+                <table>
+        <tr>
+    <label for="selection">SELECT COUNTARY</label>
+    <select name="" id="">
+     <option value="">INDIA</option>  
+     <option value="">USA</option> 
+     <option value="">GERMANY</option>
+    </select> <br> 
+        </tr>
+        <tr>
+        <td><label for="Upload">UPLOAD PIC</label></td>
+        <td><label for="type="file name="Uploadic" id="Uploadic"></label>
+        </tr>
+        <tr>
+            <td><input type="reset" value="reset"></td>
+        </tr>
+                </table>
+                </fieldset>
+                <fieldset style="width:  320px">
+                    <legend>Course Details</legend>
+                    <table>
+                        <tr>
+                            <td><label for="selectcourse">Select Course </label></td>
+                            <td>
+                                <select name="selectcourse" id="selectcourse">
+                                    <option value="javafullstack">Java Fullstack</option>
+                                    <option value="datascince">Data Scince</option>
+                                    <option value="python">Python</option>
+                                </select>
+
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="delivarymode">Delivary Mode</label></td>
+                            <td>
+                                <input
+                                type="checkbox"
+                                name="delivarymode"
+                                id="delivarymode"
+                                value="online"/>
+
+                                <label for="online">Online</label>
+                                 <input
+                                type="checkbox"
+                                name="delivarymode"
+                                id="delivarymode"
+                                value="offline"/>
+                                <label>offline</label>
+
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="comments">Comments</label></td>
+                            <td><textarea name="comments" id="Comments"></textarea></td>
+                        </tr>
+                        <tr>
+                            <td><label for ="institutename" id="Institutename"></label></td>
+
+                        </tr>
+                        <tr>
+                            <td>
+                                <label for="choosesecodelevel">chosse your present coding knowledge leve</label>
+
+                               
+                            </td>
+                            <td>
+                                <input type="range" name="choosesecodelevel" id="choosesecodelevel"/>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><input type="submit" value="submit"/></td>
+                        </tr>
+                        
+                    </table>
+                </fieldset>
+        </form>
+</body>
+</html>
